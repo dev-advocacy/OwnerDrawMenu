@@ -1,0 +1,56 @@
+// OwnerDrawMenu.rc : Resource script
+#include "resource.h"
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+// Menu
+
+IDR_MAINFRAME MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&New\tCtrl+N",        ID_FILE_NEW
+        MENUITEM "&Open...\tCtrl+O",    ID_FILE_OPEN
+        MENUITEM "&Save\tCtrl+S",       ID_FILE_SAVE
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit",               ID_APP_EXIT
+    END
+    POPUP "&Edit"
+    BEGIN
+        MENUITEM "Cu&t\tCtrl+X",        ID_EDIT_CUT
+        MENUITEM "&Copy\tCtrl+C",       ID_EDIT_COPY
+        MENUITEM "&Paste\tCtrl+V",      ID_EDIT_PASTE
+    END
+    POPUP "&Tools"
+    BEGIN
+        MENUITEM "&Options...",          ID_TOOLS_OPTIONS
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About...",           ID_HELP_ABOUT
+    END
+END
+
+/////////////////////////////////////////////////////////////////////////////
+// Icons (16x16 embedded - use your own .ico files in production)
+
+IDI_ICON_NEW     ICON "res\\new.ico"
+IDI_ICON_OPEN    ICON "res\\open.ico"
+IDI_ICON_SAVE    ICON "res\\save.ico"
+IDI_ICON_CUT     ICON "res\\cut.ico"
+IDI_ICON_COPY    ICON "res\\copy.ico"
+IDI_ICON_PASTE   ICON "res\\paste.ico"
+IDI_ICON_OPTIONS ICON "res\\options.ico"
+IDI_ICON_ABOUT   ICON "res\\about.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+// Application Icon
+IDR_MAINFRAME ICON "res\\app.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+// String Table
+
+STRINGTABLE
+BEGIN
+    IDR_MAINFRAME           "OwnerDraw Menu Demo"
+END
